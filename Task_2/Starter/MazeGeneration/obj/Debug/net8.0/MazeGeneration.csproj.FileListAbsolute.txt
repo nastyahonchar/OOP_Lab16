@@ -1,0 +1,17 @@
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\bin\Debug\net8.0\MazeGeneration.deps.json
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\bin\Debug\net8.0\MazeGeneration.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\bin\Debug\net8.0\MazeGeneration.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\bin\Debug\net8.0\Algorithms.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\bin\Debug\net8.0\MazeGrid.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\bin\Debug\net8.0\Algorithms.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\bin\Debug\net8.0\MazeGrid.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\MazeGeneration.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\MazeGeneration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\MazeGeneration.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\MazeGeneration.AssemblyInfo.cs
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\MazeGeneration.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\MazeGene.4029384B.Up2Date
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\MazeGeneration.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\refint\MazeGeneration.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\MazeGeneration.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGeneration\obj\Debug\net8.0\ref\MazeGeneration.dll

@@ -16,16 +16,16 @@ public class MazeGenerator : IMazeGenerator
         this.algorithm = algorithm;
     }
 
-    public void GenerateMaze()
+    public async Task GenerateMaze()
     {
-        algorithm.CreateMaze(mazeGrid);
+        await algorithm.CreateMazeAsync(mazeGrid);
         isGenerated = true;
     }
 
-    public string GetTextMaze(bool includePath = false)
+    public async Task<string> GetTextMaze(bool includePath = false)
     {
         if (!isGenerated)
-            GenerateMaze();
+            await GenerateMaze();
 
         if (includePath)
         {
@@ -33,21 +33,21 @@ public class MazeGenerator : IMazeGenerator
             mazeGrid.path = start.GetDistances().PathTo(mazeGrid.GetCell(mazeGrid.Rows - 1, 0));
         }
 
-        var result = mazeGrid.ToString();
+        var result = await mazeGrid.ToStringAsync();
         return result;
     }
 
-    public Image GetGraphicalMaze(bool includeHeatMap = false)
+    public async Task<Image> GetGraphicalMaze(bool includeHeatMap = false)
     {
         if (!isGenerated)
-            GenerateMaze();
+            await GenerateMaze();
 
         if (includeHeatMap)
         {
             Cell start = mazeGrid.GetCell(mazeGrid.Rows / 2, mazeGrid.Columns / 2);
             mazeGrid.distances = start.GetDistances();
         }
-        var result = mazeGrid.ToPng(30);
+        var result = await mazeGrid.ToPngAsync(30);
         return result;
     }
 }

@@ -183,4 +183,13 @@ public abstract class Grid
         return mazeImage;
     }
 
+    public Task<Image> ToPngAsync(int cellSize = 10) 
+    { 
+        return Task.Run(() => ToPng(cellSize)); 
+    } 
+
+    public Task<string> ToStringAsync() 
+    { 
+        return Task.Run(() => ToString()); 
+    } 
 }

@@ -1,0 +1,15 @@
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\bin\Debug\net8.0\Algorithms.deps.json
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\bin\Debug\net8.0\Algorithms.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\bin\Debug\net8.0\Algorithms.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\bin\Debug\net8.0\MazeGrid.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\bin\Debug\net8.0\MazeGrid.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\Algorithms.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\Algorithms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\Algorithms.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\Algorithms.AssemblyInfo.cs
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\Algorithms.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\Algorithms.csproj.Up2Date
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\Algorithms.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\refint\Algorithms.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\Algorithms.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\Algorithms\obj\Debug\net8.0\ref\Algorithms.dll

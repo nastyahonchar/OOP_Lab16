@@ -1,0 +1,12 @@
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\bin\Debug\net8.0\MazeGrid.deps.json
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\bin\Debug\net8.0\MazeGrid.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\bin\Debug\net8.0\MazeGrid.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\MazeGrid.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\MazeGrid.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\MazeGrid.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\MazeGrid.AssemblyInfo.cs
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\MazeGrid.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\MazeGrid.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\refint\MazeGrid.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\MazeGrid.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_2\Starter\MazeGrid\obj\Debug\net8.0\ref\MazeGrid.dll
