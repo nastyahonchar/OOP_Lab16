@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\bin\Debug\net8.0\ProductOrder.Library.deps.json
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\bin\Debug\net8.0\ProductOrder.Library.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\bin\Debug\net8.0\ProductOrder.Library.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\obj\Debug\net8.0\ProductOrder.Library.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\obj\Debug\net8.0\ProductOrder.Library.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\obj\Debug\net8.0\ProductOrder.Library.AssemblyInfo.cs
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\obj\Debug\net8.0\ProductOrder.Library.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\obj\Debug\net8.0\ProductOrder.Library.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\obj\Debug\net8.0\refint\ProductOrder.Library.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\obj\Debug\net8.0\ProductOrder.Library.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_4\Starter\ProductOrder.Library\obj\Debug\net8.0\ref\ProductOrder.Library.dll
