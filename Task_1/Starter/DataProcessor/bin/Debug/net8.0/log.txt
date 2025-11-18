@@ -1,0 +1,20 @@
+==================
+2025-11-18T12:12:34: Wrong number of fields in record - INVALID RECORD FORMAT
+2025-11-18T12:12:34: Cannot parse Start Date field - 20,Check,Date,0/2//,9,{1} {0}
+2025-11-18T12:12:34: Wrong number of fields in record - BAD RECORD
+2025-11-18T12:12:34: Cannot parse Rating field - 21,Check,Rating,2014/05/03,a,
+==================
+2025-11-18T12:13:37: Wrong number of fields in record - INVALID RECORD FORMAT
+2025-11-18T12:13:37: Cannot parse Start Date field - 20,Check,Date,0/2//,9,{1} {0}
+2025-11-18T12:13:37: Wrong number of fields in record - BAD RECORD
+2025-11-18T12:13:37: Cannot parse Rating field - 21,Check,Rating,2014/05/03,a,
+==================
+2025-11-18T12:39:19: Wrong number of fields in record - INVALID RECORD FORMAT
+2025-11-18T12:39:19: Cannot parse Start Date field - 20,Check,Date,0/2//,9,{1} {0}
+2025-11-18T12:39:19: Wrong number of fields in record - BAD RECORD
+2025-11-18T12:39:19: Cannot parse Rating field - 21,Check,Rating,2014/05/03,a,
+==================
+2025-11-18T12:44:03: Wrong number of fields in record - INVALID RECORD FORMAT
+2025-11-18T12:44:03: Cannot parse Start Date field - 20,Check,Date,0/2//,9,{1} {0}
+2025-11-18T12:44:03: Wrong number of fields in record - BAD RECORD
+2025-11-18T12:44:03: Cannot parse Rating field - 21,Check,Rating,2014/05/03,a,
