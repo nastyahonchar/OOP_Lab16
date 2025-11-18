@@ -1,0 +1,11 @@
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\bin\Debug\net8.0\TaskAwait.Shared.deps.json
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\bin\Debug\net8.0\TaskAwait.Shared.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\bin\Debug\net8.0\TaskAwait.Shared.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\obj\Debug\net8.0\TaskAwait.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\obj\Debug\net8.0\TaskAwait.Shared.AssemblyInfoInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\obj\Debug\net8.0\TaskAwait.Shared.AssemblyInfo.cs
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\obj\Debug\net8.0\TaskAwait.Shared.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\obj\Debug\net8.0\TaskAwait.Shared.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\obj\Debug\net8.0\refint\TaskAwait.Shared.dll
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\obj\Debug\net8.0\TaskAwait.Shared.pdb
+C:\Users\User\Desktop\Університет\ООП\ЛР №16\Task_3\Starter\TaskAwait.Shared\obj\Debug\net8.0\ref\TaskAwait.Shared.dll

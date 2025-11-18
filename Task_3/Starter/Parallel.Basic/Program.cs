@@ -19,10 +19,10 @@ class Program
         Console.WriteLine(ids.ToDelimitedString(","));
 
         // Option 1 = Run Sequentially
-        await RunSequentially(ids);
+        //await RunSequentially(ids);
 
         // Option 2 = Task w/ Continuation
-        //await RunWithContinuation(ids);
+        await RunWithContinuation(ids);
 
         // Option 3 = Channels
         //await RunWithChannel(ids);
@@ -57,10 +57,7 @@ class Program
             Task continuation = personTask.ContinueWith(task =>
             {
                 var person = task.Result;
-                lock (ids)
-                {
-                    DisplayPerson(person);
-                }
+                DisplayPerson(person);
             });
             allContinuations.Add(continuation);
         }
@@ -116,18 +113,18 @@ class Program
             async (id, token) =>
             {
                 var person = await reader.GetPersonAsync(id);
-                lock (ids)
-                {
-                    DisplayPerson(person);
-                }
+                DisplayPerson(person);
             });
     }
 
     static void DisplayPerson(Person person)
     {
-        Console.WriteLine("--------------");
-        Console.WriteLine($"{person.Id}: {person}");
-        Console.WriteLine($"{person.StartDate:D}");
-        Console.WriteLine($"Rating: {new string('*', person.Rating)}");
+        StringBuilder builder = new(); 
+        builder.AppendLine("--------------"); 
+        builder.AppendLine($"{person.Id}: {person}"); 
+        builder.AppendLine($"{person.StartDate:D}"); 
+        builder.Append($"Rating: {new string('*', person.Rating)}"); 
+
+        Console.WriteLine(builder.ToString());
     }
 }
